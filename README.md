@@ -11,21 +11,21 @@ This repository holds only the stimuli (`stimulus.js`) and the page that starts 
 
 Each image is an 8 × 8 checkerboard.
 
-- **Grey checks:** half the checks are grey, the same grey as the screen background (CIELAB L\* 60), in every
-  image.
-- **Coloured checks:** the other half all have one colour, from a plane of constant lightness in CIELAB:
-  a\* = 18·x, b\* = 18·y, with x and y between −1 and 1.
-- **Condition:** the lightness of that plane, chosen on the start screen.
+- **Coloured checks:** half the checks all have one colour, from a plane of constant lightness in CIELAB
+  (L\* 60): a\* = 18·x, b\* = 18·y, with x and y between −1 and 1.
+- **Grey checks:** the other half are grey, the same grey as the screen background, in every image.
+- **Condition:** the lightness of the background (and so of the grey checks), chosen on the start screen.
 
-| condition | coloured checks | background |
+| condition | background and grey checks | coloured checks |
 |---|---|---|
-| `lower` | L\* 45 (darker) | L\* 60 |
-| `equal` | L\* 60 (same lightness) | L\* 60 |
-| `higher` | L\* 75 (lighter) | L\* 60 |
+| `darker` | L\* 45 | L\* 60 |
+| `equal` | L\* 60 | L\* 60 |
+| `lighter` | L\* 75 | L\* 60 |
 
-The background and the a\*, b\* range are the same in all three conditions, so a point (x, y) is the same
-chromaticity in each, and only its luminance contrast with the background differs. The range of ±18 is the
-largest that stays inside the sRGB gamut at all three lightnesses.
+The coloured checks are the same in all three conditions: a point (x, y) is the same colour in each, and only
+its luminance contrast with the surround differs. (In version 1 of the stimuli it was the other way round: the
+background stayed at L\* 60 and the coloured checks were at L\* 45, 60 or 75. Version 1 data should not be
+pooled with version 2, except that the `equal` condition is the same images in both.)
 
 In the `equal` condition the board disappears at the centre of the plane (a\* = b\* = 0), where the coloured
 checks are the background grey.
@@ -40,7 +40,7 @@ Open `index.html` in Chrome (an internet connection is needed to fetch the core)
 subject ID and press Start. Answer with the up, left or right arrow key, or by clicking. Download the data at
 the end.
 
-The condition can also be set in the address, for example `index.html?luminance=higher&lock=1`.
+The condition can also be set in the address, for example `index.html?background=lighter&lock=1`.
 
 ## Changing the stimuli
 
