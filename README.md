@@ -4,7 +4,7 @@ A three-image odd-one-out colour discrimination task with checkerboard stimuli. 
 discrimination ellipses (MacAdam ellipses) depend on the luminance contrast between the colours and their
 background.
 
-The task itself is the [oddity](https://github.com/ahwillia/oddity) core, loaded at a fixed version (`v0.6.2`).
+The task itself is the [oddity](https://github.com/ahwillia/oddity) core, loaded at a fixed version (`v0.6.3`).
 This repository holds only the stimuli (`stimulus.js`) and the page that starts the task (`index.html`).
 
 ## The stimuli
